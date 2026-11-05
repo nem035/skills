@@ -1,0 +1,17 @@
+{
+  "name": "nem035-skills",
+  "owner": { "name": "Nemanja Stojanovic" },
+  "metadata": {
+    "description": "Agent skills by nem035: practical, language-agnostic know-how for building reliable AI features.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "llm-evals",
+      "description": "Design, audit and interpret LLM evals you can trust: broken vs failed trials, production parity, score ranges, the luck check for comparisons, gates vs scored evals, grader and judge checks, and held-out test sets.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/llm-evals"]
+    }
+  ]
+}
