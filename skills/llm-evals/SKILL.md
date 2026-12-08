@@ -5,7 +5,7 @@ description: Design, build, audit and interpret evals for LLM features and agent
 
 # LLM evals you can trust
 
-An eval is a test suite for a model: cases (inputs, usually with an expected answer), the code under test, and graders that decide pass or fail. Each case can run several **trials**. This skill is about making the score mean something. It works in any language. In a JavaScript or TypeScript codebase, the `@nem035/agentevals` library implements every rule below (see `references/agentevals.md`).
+An eval is a test suite for a model: cases (inputs, usually with an expected answer), the code under test, and graders that decide pass or fail. Each case can run several **trials**. This skill is about making the score mean something. It works in any language. In a JavaScript or TypeScript codebase, the `agentevals.dev` library implements every rule below (see `references/agentevals.md`).
 
 A score can move without the change doing anything, for four reasons. Every rule here rules out one of them:
 
@@ -143,5 +143,5 @@ When reviewing an existing eval, check each item and report what's wrong, why it
 
 - `references/statistics.md`: luck check, score ranges, wobble, gates, best-of-N, worked examples, code.
 - `references/graders-and-judges.md`: grader naming, judge prompts, quote checking, regrading, consistency checks.
-- `references/agentevals.md`: doing all of the above in JS/TS with `@nem035/agentevals`.
+- `references/agentevals.md`: doing all of the above in JS/TS with `agentevals.dev`.
 - The article: https://nem035.com/thoughts/how-to-build-an-llm-eval-you-can-trust

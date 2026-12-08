@@ -1,9 +1,9 @@
-# Using @nem035/agentevals (JavaScript and TypeScript)
+# Using agentevals.dev (JavaScript and TypeScript)
 
-In a JS/TS codebase, `@nem035/agentevals` implements every rule in this skill, so you don't have to write the statistics yourself. It is provider-agnostic: the task is any function, and a judge is any `(prompt: string) => Promise<string>`.
+In a JS/TS codebase, `agentevals.dev` implements every rule in this skill, so you don't have to write the statistics yourself. It is provider-agnostic: the task is any function, and a judge is any `(prompt: string) => Promise<string>`.
 
 ```bash
-npm install -D @nem035/agentevals
+npm install -D agentevals.dev
 npx agentevals init          # agentevals.config.ts plus an example eval
 npx agentevals run
 ```
@@ -28,7 +28,7 @@ npx agentevals run
 
 ```ts
 // evals/dates.eval.ts
-import { defineEval, grader } from '@nem035/agentevals'
+import { defineEval, grader } from 'agentevals.dev'
 import { extractDate } from '../src/extract'
 
 export default defineEval({
